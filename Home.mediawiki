@@ -1,4 +1,4 @@
-Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under the [https://github.com/opencomputeproject/OCP-FTI-Future_Technologies_Initiative Future Technologies Initiative]
+Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under the [https://github.com/opencomputeproject/OCP-FTI-Future_Technologies_Initiative/wiki Future Technologies Initiative]
 
 ===Leadership===
 
