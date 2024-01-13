@@ -1,0 +1,17 @@
+Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under the [https://github.com/opencomputeproject/OCP-FTI-Future_Technologies_Initiative Future Technologies Initiative]
+
+===Leadership===
+
+* Workstream Lead
+:- [mailto:rob.swartzentruber@ocproject.net Ron Swartzentruber] (Lightelligence)
+
+===Get Involved by===
+
+* Joining the mailing list - [https://ocp-all.groups.io/g/OCP-SROI SROI Mailing list]
+* Attending the meetings - [https://ocp-all.groups.io/g/OCP-SROI/calendar SROI Meeting Calendar]
+
+===Documents===
+* Coming Soon
+
+===Recordings from Past Calls===
+* Coming Soon
