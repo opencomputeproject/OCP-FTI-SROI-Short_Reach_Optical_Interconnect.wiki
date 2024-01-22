@@ -3,7 +3,7 @@ Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under 
 ===Leadership===
 
 * Workstream Lead
-:- [mailto:rob.swartzentruber@ocproject.net Ron Swartzentruber] (Lightelligence)
+:- [mailto:ron.swartzentruber@ocproject.net Ron Swartzentruber] (Lightelligence)
 
 ===Get Involved by===
 
