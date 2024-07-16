@@ -1,9 +1,9 @@
-Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under the [https://github.com/opencomputeproject/OCP-FTI-Future_Technologies_Initiative/wiki Future Technologies Initiative]
+Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under the [https://www.opencompute.org/w/index.php?title=OCP_Future_Technologies_Initiative Future Technologies Initiative]
 
 ===Leadership===
 
 * Workstream Lead
-:- [mailto:ron.swartzentruber@ocproject.net Ron Swartzentruber] (Lightelligence)
+:- [mailto:rob.swartzentruber@ocproject.net Ron Swartzentruber] (Lightelligence)
 
 ===Get Involved by===
 
@@ -15,5 +15,20 @@ Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under 
 
 ===Recordings from Past Calls===
 
+* [https://www.youtube.com/watch?v=z3yi2IdJvqE Jul 11, 2024]
+* [https://www.youtube.com/watch?v=lseJH_1wZEA Jun 27, 2024]
+* [https://www.youtube.com/watch?v=88hvMYtBeEg Jun 20, 2024]
+* [https://www.youtube.com/watch?v=LsBTh0S02m0 Jun 17, 2024]
+* [https://www.youtube.com/watch?v=GTKNZhbebXw Jun 13, 2024]
+* [https://www.youtube.com/watch?v=tHqobIHl384 May 30, 2024]
+* [https://www.youtube.com/watch?v=Jbgjobv0Uic May 16, 2024]
+* [https://www.youtube.com/watch?v=UjT3KqF4VJA May 02, 2024]
+* [https://www.youtube.com/watch?v=X8qdZIWxnz8 Apr 18, 2024]
+* [https://www.youtube.com/watch?v=gX44JlTzdiQ Apr 11, 2024]
+* [https://www.youtube.com/watch?v=U56QbMDi7Fc Apr 04, 2024]
+* [https://www.youtube.com/watch?v=86rhl2iZREA Mar 21, 2024]
+* [https://www.youtube.com/watch?v=cRvfplVAj-I Mar 14, 2024]
+* [https://www.youtube.com/watch?v=Qn7G1qvE0hs Mar 07, 2024]
+* [https://www.youtube.com/watch?v=T_LM40Vuk2U Feb 29, 2024]
 * [https://www.youtube.com/watch?v=TSSe4crNtLA Feb 22, 2024]
 * [https://www.youtube.com/watch?v=n00kYLYZh_0 Feb 09, 2024]
