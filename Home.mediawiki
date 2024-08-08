@@ -1,20 +1,23 @@
 Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under the [https://www.opencompute.org/w/index.php?title=OCP_Future_Technologies_Initiative Future Technologies Initiative]
 
+
 ===Leadership===
 
 * Workstream Lead
 :- [mailto:rob.swartzentruber@ocproject.net Ron Swartzentruber] (Lightelligence)
+:- [mailto:bobby.lu@ocproject.net Bobby Lu] (Lightelligence)
 
-===Get Involved by===
 
-* Joining the mailing list - [https://ocp-all.groups.io/g/OCP-SROI SROI Mailing list]
-* Attending the meetings - [https://ocp-all.groups.io/g/OCP-SROI/calendar SROI Meeting Calendar]
+===Blog===
+* [https://www.opencompute.org/blog/short-reach-optical-interconnects-coming-soon-to-a-data-center-near-you Short reach optical interconnects coming to a data center near you]
 
 ===Documents===
-* Coming Soon
+* [https://www.opencompute.org/documents/ocp-white-paper-on-short-reach-in-server-photonic-interconnects-michael-bortz-dec-27-2023-r1d4-pdf-1 Short Reach, Photonic Interconnect for Compute: A Market and Technology Landscape]
 
 ===Recordings from Past Calls===
-
+* [https://www.youtube.com/watch?v=h5OBw-xdSmA Aug 01, 2024]
+* [https://www.youtube.com/watch?v=D-I_Y9stg1U Jul 25, 2024]
+* [https://www.youtube.com/watch?v=hc1lNxgUxCI Jul 18, 2024]
 * [https://www.youtube.com/watch?v=z3yi2IdJvqE Jul 11, 2024]
 * [https://www.youtube.com/watch?v=lseJH_1wZEA Jun 27, 2024]
 * [https://www.youtube.com/watch?v=88hvMYtBeEg Jun 20, 2024]
