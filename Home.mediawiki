@@ -1,10 +1,21 @@
 Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under the [https://www.opencompute.org/w/index.php?title=OCP_Future_Technologies_Initiative Future Technologies Initiative]
 
 
+The SROI mission is to guide the industry on how short-reach optics can improve processor to processor and processor to memory bandwidth, by clearly defining the requirements and metrics for optical compute I/O for the OCP community. For more about the SROI FTI workstream, please read this blog about the latest white paper contribution.
+
+===Scope===
+Define requirements and metrics for optical I/O:
+*Define the applications and use cases
+*Find out the benchmark for each case
+*Document key issues that must be resolved
+Encourage technical innovations:
+*Define the parameters
+Produce OCP requirements document
+
 ===Leadership===
 
 * Workstream Lead
-:- [mailto:rob.swartzentruber@ocproject.net Ron Swartzentruber] (Lightelligence)
+:- [mailto:rob.swartzentruber@ocproject.net Ron Swartzentruber] (AMD)
 :- [mailto:bobby.lu@ocproject.net Bobby Lu] (Lightelligence)
 
 
@@ -15,6 +26,25 @@ Welcome to the Short Reach Optical Interconnect (SROI) workstream, formed under 
 * [https://www.opencompute.org/documents/ocp-white-paper-on-short-reach-in-server-photonic-interconnects-michael-bortz-dec-27-2023-r1d4-pdf-1 Short Reach, Photonic Interconnect for Compute: A Market and Technology Landscape]
 
 ===Recordings from Past Calls===
+====2025====
+* [https://www.youtube.com/watch?v=UXSdUPcGmQw Feb 13, 2025]
+* [https://www.youtube.com/watch?v=bdMAnoyYNX0 Feb 06, 2025]
+* [https://www.youtube.com/watch?v=l90PNFZOD2Q Jan 30, 2025]
+* [https://www.youtube.com/watch?v=v9uKJ_0IAxY Jan 16, 2025]
+====2024====
+* [https://www.youtube.com/watch?v=joT1nt8ZRyk Dec 19, 2024]
+* [https://www.youtube.com/watch?v=IBneLMMyBo0 Dec 05, 2024]
+* [https://www.youtube.com/watch?v=Ws2CptfOLe0 Nov 14, 2024]
+* [https://www.youtube.com/watch?v=TTaXECbzxrc Oct 31, 2024]
+* [https://www.youtube.com/watch?v=jX23W8zrUa0 Oct 16, 2024]
+* [https://www.youtube.com/watch?v=d8tGnZQEu4o Oct 11, 2024]
+* [https://www.youtube.com/watch?v=6tJUkqITjZ4 Oct 03, 2024]
+* [https://www.youtube.com/watch?v=AKIdj09qe84 Sep 19, 2024]
+* [https://www.youtube.com/watch?v=HBisLNWGB88 Sep 12, 2024]
+* [https://www.youtube.com/watch?v=m97a9Equg8A Sep 05, 2024]
+* [https://www.youtube.com/watch?v=hN3jo5THuXY Aug 22, 2024]
+* [https://www.youtube.com/watch?v=PzULxXT8L_M Aug 20, 2024]
+* [https://www.youtube.com/watch?v=XwK9iTqOK8Q Aug 08, 2024]
 * [https://www.youtube.com/watch?v=h5OBw-xdSmA Aug 01, 2024]
 * [https://www.youtube.com/watch?v=D-I_Y9stg1U Jul 25, 2024]
 * [https://www.youtube.com/watch?v=hc1lNxgUxCI Jul 18, 2024]
