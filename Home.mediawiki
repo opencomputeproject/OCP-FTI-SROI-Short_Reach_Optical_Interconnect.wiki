@@ -15,9 +15,8 @@ Produce OCP requirements document
 ===Leadership===
 
 * Workstream Lead
-:- [mailto:rob.swartzentruber@ocproject.net Ron Swartzentruber] (AMD)
+:- [mailto:ron.swartzentruber@ocproject.net Ron Swartzentruber] (AMD)
 :- [mailto:bobby.lu@ocproject.net Bobby Lu] (Lightelligence)
-
 
 ===Blog===
 * [https://www.opencompute.org/blog/short-reach-optical-interconnects-coming-soon-to-a-data-center-near-you Short reach optical interconnects coming to a data center near you]
@@ -37,13 +36,11 @@ Produce OCP requirements document
 * [https://www.youtube.com/watch?v=Ws2CptfOLe0 Nov 14, 2024]
 * [https://www.youtube.com/watch?v=TTaXECbzxrc Oct 31, 2024]
 * [https://www.youtube.com/watch?v=jX23W8zrUa0 Oct 16, 2024]
-* [https://www.youtube.com/watch?v=d8tGnZQEu4o Oct 11, 2024]
 * [https://www.youtube.com/watch?v=6tJUkqITjZ4 Oct 03, 2024]
 * [https://www.youtube.com/watch?v=AKIdj09qe84 Sep 19, 2024]
 * [https://www.youtube.com/watch?v=HBisLNWGB88 Sep 12, 2024]
 * [https://www.youtube.com/watch?v=m97a9Equg8A Sep 05, 2024]
 * [https://www.youtube.com/watch?v=hN3jo5THuXY Aug 22, 2024]
-* [https://www.youtube.com/watch?v=PzULxXT8L_M Aug 20, 2024]
 * [https://www.youtube.com/watch?v=XwK9iTqOK8Q Aug 08, 2024]
 * [https://www.youtube.com/watch?v=h5OBw-xdSmA Aug 01, 2024]
 * [https://www.youtube.com/watch?v=D-I_Y9stg1U Jul 25, 2024]
@@ -51,7 +48,6 @@ Produce OCP requirements document
 * [https://www.youtube.com/watch?v=z3yi2IdJvqE Jul 11, 2024]
 * [https://www.youtube.com/watch?v=lseJH_1wZEA Jun 27, 2024]
 * [https://www.youtube.com/watch?v=88hvMYtBeEg Jun 20, 2024]
-* [https://www.youtube.com/watch?v=LsBTh0S02m0 Jun 17, 2024]
 * [https://www.youtube.com/watch?v=GTKNZhbebXw Jun 13, 2024]
 * [https://www.youtube.com/watch?v=tHqobIHl384 May 30, 2024]
 * [https://www.youtube.com/watch?v=Jbgjobv0Uic May 16, 2024]
